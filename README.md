@@ -48,4 +48,3 @@ Taskly é um gerenciador de tarefas premium e minimalista, focado em uma experi�
 Este projeto utiliza variáveis de ambiente para gerenciar chaves de API. O arquivo `.gitignore` está configurado para impedir que segredos sejam expostos publicamente. Nunca compartilhe seu arquivo `.env`.
 
 ---
-Desenvolvido com ❤️ por Antigravity.
